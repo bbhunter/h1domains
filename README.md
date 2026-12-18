@@ -2,7 +2,7 @@
 hackerone "in-scope" domains
 
 `python3 hackerone.py`
-## Domains with Bounties (Last Updated Thu Dec 17 23:31:00 UTC 2026)
+## Domains with Bounties (Last Updated Fri Dec 18 04:37:56 UTC 2026)
 ```
 api.agentprocessing.com
 corp-appointment-scheduling.com
